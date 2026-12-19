@@ -1,0 +1,6 @@
+# Verify a second key-authenticated session and console access before applying.
+PermitRootLogin no
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+PubkeyAuthentication yes
+MaxAuthTries 3

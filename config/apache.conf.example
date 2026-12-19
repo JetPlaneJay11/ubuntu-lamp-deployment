@@ -1,0 +1,7 @@
+# Example for a dedicated lab host. Adapt the hostname and document root.
+ServerName lamp-server:80
+<Directory /var/www/html>
+    DirectoryIndex disabled
+    DirectoryIndex lamp-demo.php
+    Options -Indexes
+</Directory>
