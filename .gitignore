@@ -1,0 +1,13 @@
+.env*
+*.key
+*.pem
+*.pub
+id_*
+*_ed25519*
+db-password*
+*.bak
+*.log
+*.sql.gz
+*.dump
+.DS_Store
+Thumbs.db
