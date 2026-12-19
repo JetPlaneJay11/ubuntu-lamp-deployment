@@ -39,7 +39,7 @@ The application initially could not read its credential file. I tested access as
 
 ## Repository guide
 
-The report and screenshots document my original VM. The source and configuration examples below are reconstructions based on the deployment record. They have not been run together on a fresh VM.
+The PHP file matches the version deployed on my lab VM. I verified it against the server's SHA-256 checksum. The SQL and configuration examples were reconstructed from my deployment notes and have not been tested together on a fresh VM.
 
 - [PHP application](app/lamp-demo.php) reads a local credential, queries MySQL with PDO and escapes displayed values.
 - [MySQL schema](database/schema.sql) defines the table and its five demonstration rows.
